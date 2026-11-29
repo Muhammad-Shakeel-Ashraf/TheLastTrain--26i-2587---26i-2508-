@@ -1,1 +1,24 @@
-summary
+THE LAST TRAIN - GAME SUMMARY
+=============================
+Result: VICTORY
+Final Score: 520
+Remaining Energy: 21
+Remaining Time: 9
+
+Objectives:
+[x] Objective 0
+[x] Objective 1
+[x] Objective 2
+[x] Objective 3
+[x] Objective 4
+[x] Objective 5
+[x] Objective 6
+[x] Objective 7
+[x] Objective 8
+[x] Objective 9
+[x] Objective 10
+[x] Objective 11
+[x] Objective 12
+[x] Objective 13
+[x] Objective 14
+[ ] Objective 15
