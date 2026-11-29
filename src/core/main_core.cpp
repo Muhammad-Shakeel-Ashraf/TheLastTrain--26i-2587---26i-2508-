@@ -5,6 +5,8 @@
 #include <iostream>
 
 int main() {
+
+
     // Player State Primitives
     int playerFloor = 0;
     int playerRoom = 0;
@@ -42,7 +44,7 @@ int main() {
     std::cout << " THE LAST TRAIN - SIMULATION INITIALIZED   \n";
     std::cout << "===========================================\n";
 
-    runSimulation(playerFloor, playerRoom, energy, time, score,
+   runSimulation(playerFloor, playerRoom, energy, time, score,
                   inventory, inventoryCount, objectives, emergencyTripsLeft,
                   horizontalConn, roomEntities, entityCounts);
 
