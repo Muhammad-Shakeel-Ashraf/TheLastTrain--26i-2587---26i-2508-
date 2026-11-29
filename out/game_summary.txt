@@ -1,24 +1,25 @@
 THE LAST TRAIN - GAME SUMMARY
 =============================
-Result: DEFEAT
-Final Score: 60
-Remaining Energy: 80
-Remaining Time: 36
+Result: VICTORY
+Final Score: 520
+Remaining Energy: 21
+Remaining Time: 9
 
 Objectives:
 [x] Objective 0
 [x] Objective 1
-[ ] Objective 2
-[ ] Objective 3
-[ ] Objective 4
-[ ] Objective 5
+[x] Objective 2
+[x] Objective 3
+[x] Objective 4
+[x] Objective 5
 [x] Objective 6
 [x] Objective 7
 [x] Objective 8
 [x] Objective 9
-[ ] Objective 10
-[ ] Objective 11
-[ ] Objective 12
-[ ] Objective 13
-[ ] Objective 14
-[x] Objective 15
+[x] Objective 10
+[x] Objective 11
+[x] Objective 12
+[x] Objective 13
+[x] Objective 14
+[ ] Objective 15
+
