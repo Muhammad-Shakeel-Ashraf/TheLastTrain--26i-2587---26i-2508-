@@ -140,4 +140,3 @@ bool awardOnce(int& score, bool objectives[NUM_OBJECTIVES], int objectiveIndex, 
   applyScoreDelta(score, points);
   return true;
 }
-
